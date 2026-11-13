@@ -84,7 +84,7 @@ jobs:
           labels: |
             org.opencontainers.image.title=wireproxy
             org.opencontainers.image.description=Wireproxy master with capacity and Landlock patches
-            org.opencontainers.image.source=https://github.com/Aethersailor/wireproxy-docker
+            org.opencontainers.image.source=https://github.com/Aethersailor/wireproxy-patched
             org.opencontainers.image.revision=${{ github.sha }}
             org.opencontainers.image.version=master-${{ steps.upstream.outputs.revision }}
             org.opencontainers.image.licenses=ISC

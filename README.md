@@ -83,7 +83,7 @@ docker compose pull
 docker compose up -d
 ```
 
-每天北京时间 11:43 跟踪上游最新 `master` 提交并完整重建，刷新基础镜像和系统包。定时执行可能延迟，记录见[发布工作流](https://github.com/Aethersailor/wireproxy-docker/actions/workflows/wireproxy.yml)。镜像更新后，已运行的容器仍需自行更新。
+每天北京时间 11:43 跟踪上游最新 `master` 提交并完整重建，刷新基础镜像和系统包。定时执行可能延迟，记录见[发布工作流](https://github.com/Aethersailor/wireproxy-patched/actions/workflows/wireproxy.yml)。镜像更新后，已运行的容器仍需自行更新。
 
 查看镜像版本和构建来源：
 
@@ -112,6 +112,6 @@ Landlock 补丁仅增加 `/proc/sys/net/core/somaxconn` 的只读权限，供 Go
 
 ## 反馈与许可
 
-镜像启动、权限或本仓库补丁问题请在[本仓库 Issues](https://github.com/Aethersailor/wireproxy-docker/issues) 反馈，附上版本或构建信息、宿主机架构和错误日志；提交配置前移除私钥等敏感信息。上游功能与配置说明见 [wireproxy 项目](https://github.com/windtf/wireproxy)。
+镜像启动、权限或本仓库补丁问题请在[本仓库 Issues](https://github.com/Aethersailor/wireproxy-patched/issues) 反馈，附上版本或构建信息、宿主机架构和错误日志；提交配置前移除私钥等敏感信息。上游功能与配置说明见 [wireproxy 项目](https://github.com/windtf/wireproxy)。
 
 wireproxy 许可证：[ISC](LICENSE)。修改的 WireGuard 依赖遵循上游 MIT 许可证，镜像中保留其许可证文件。
