@@ -11,8 +11,6 @@ on:
       - '!.github/**'
       - '!AGENTS.md'
       - '.github/workflows/wireproxy.yml'
-  schedule:
-    - cron: '43 3 * * *'
   workflow_dispatch:
 
 permissions:
