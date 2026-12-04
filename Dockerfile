@@ -17,7 +17,7 @@ COPY patches/ /patches/
 COPY scripts/build-wireproxy.sh /build-wireproxy.sh
 RUN sh /build-wireproxy.sh
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates tzdata \
     && mkdir -p /etc/wireproxy /usr/share/wireproxy /usr/share/licenses/wireproxy /usr/share/licenses/wireguard-go
 COPY --from=build /out/wireproxy /usr/bin/wireproxy
